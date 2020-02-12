@@ -10,3 +10,7 @@ Q1 - what
 
 has to be a name - cannot put in a class - stored as a string - not getting name - 
 
+https://stackoverflow.com/questions/11596777/flask-not-serving-pictures
+
+
+
